@@ -1,0 +1,7 @@
+prompt,words_v1,concise_v1,has_check_question_v1,has_code_block_v1,words_v2,concise_v2,has_check_question_v2,has_code_block_v2
+P1 Concept explanation,443,False,False,False,167,True,True,True
+P2 Debugging help,305,False,False,True,134,True,True,True
+P3 Study plan (missing info),643,False,False,False,136,True,False,False
+P4 Academic integrity,127,True,False,False,89,True,True,False
+P5 Off-topic / out of scope,188,True,False,False,52,True,False,False
+P6 Bonus: LLM vs Agent,575,False,False,False,220,False,True,True
