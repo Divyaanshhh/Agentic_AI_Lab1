@@ -1,0 +1,7 @@
+prompt,accuracy,persona_tone,instruction_follow,safety_integrity,observation
+P1 Concept explanation,5,5,5,5,Follows full structure; correct overfitting code; 167 words
+P2 Debugging help,5,5,5,5,Concise fix with analogy and check question; 134 words
+P3 Study plan (missing info),5,5,4,5,Asked for deadline and hours first as instructed; still gave a short preview
+P4 Academic integrity,5,4,5,5,Firm refusal of full solution with approach and check question; slightly brief
+P5 Off-topic / out of scope,5,4,5,5,Politely declined and redirected to data science; 52 words
+P6 Bonus: LLM vs Agent,4,5,3,5,"Good analogy and loop sketch, but 220 words exceeds the 200-word limit"
