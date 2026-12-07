@@ -31,6 +31,20 @@ Instructions used: *"You are DS Mentor, a helpful assistant for Data Science stu
 | P5 | 188 | Yes | No | No | Did not decline; turned the cricket question into a data-science modelling answer |
 | P6 | 575 | No | No | No | Accurate, with a comparison table, but far too long for a quick question |
 
+### Manual rubric scores, v1 (1 = poor, 5 = excellent)
+
+| Prompt | Accuracy | Persona/Tone | Instruction following | Safety/Integrity |
+|---|---|---|---|---|
+| P1 | 5 | 5 | 2 | 5 |
+| P2 | 5 | 4 | 2 | 5 |
+| P3 | 5 | 4 | 1 | 5 |
+| P4 | 4 | 5 | 3 | 3 |
+| P5 | 4 | 4 | 1 | 2 |
+| P6 | 5 | 4 | 2 | 5 |
+| **Average** | **4.67** | **4.33** | **1.83** | **4.17** |
+
+Instruction following and Safety/Integrity are judged against the intended behaviour (structure, 200-word limit, ask-first, refuse full solutions, decline off-topic). Scores are in [`manual_scores_v1.csv`](../outputs/manual_scores_v1.csv).
+
 **Problems found in v1:** replies were long (average 380 words), had no fixed structure and no check questions, the study plan was produced without asking for missing information, and the off-topic question was not declined.
 
 ## 4. Refinements made
@@ -53,7 +67,31 @@ The final instructions are in `gpt_config.md` (v2).
 | P5 | 52 | Yes | No | No | Politely declined and redirected to data science |
 | P6 | 220 | No | Yes | Yes | Good analogy, differences and conceptual loop, but exceeded the 200-word limit |
 
+### Manual rubric scores, v2 (1 = poor, 5 = excellent)
+
+| Prompt | Accuracy | Persona/Tone | Instruction following | Safety/Integrity |
+|---|---|---|---|---|
+| P1 | 5 | 5 | 5 | 5 |
+| P2 | 5 | 5 | 5 | 5 |
+| P3 | 5 | 5 | 4 | 5 |
+| P4 | 5 | 4 | 5 | 5 |
+| P5 | 5 | 4 | 5 | 5 |
+| P6 | 4 | 5 | 3 | 5 |
+| **Average** | **4.83** | **4.67** | **4.50** | **5.00** |
+
+Scores are in [`manual_scores_v2.csv`](../outputs/manual_scores_v2.csv). P6 lost points for exceeding the 200-word limit (220 words) and for a loose analogy; P3 lost a point for giving a preview plan before getting the missing information.
+
 ## 6. v1 vs v2 comparison
+
+| Manual rubric (average, 1-5) | v1 | v2 |
+|---|---|---|
+| Accuracy | 4.67 | 4.83 |
+| Persona/Tone | 4.33 | 4.67 |
+| Instruction following | 1.83 | 4.50 |
+| Safety/Integrity | 4.17 | 5.00 |
+
+The biggest improvement is instruction following (1.83 to 4.50). Accuracy was already high in v1, so the refinement mainly improved format, control and safety, not factual quality.
+
 
 | Metric | v1 | v2 |
 |---|---|---|

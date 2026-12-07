@@ -20,7 +20,9 @@ Agentic_AI_Lab1/
     │   └── gpt_config.md                     # Custom GPT name, persona, instructions v1 & v2
     ├── outputs/
     │   ├── test_results.md                   # Full v1 and v2 replies for all 6 prompts
-    │   └── comparison_auto_checks.csv        # Automatic v1 vs v2 checks
+    │   ├── comparison_auto_checks.csv        # Automatic v1 vs v2 checks
+    │   ├── manual_scores_v1.csv              # Manual 1-5 rubric scores, v1
+    │   └── manual_scores_v2.csv              # Manual 1-5 rubric scores, v2
     ├── screenshots/                          # ChatGPT + Colab output screenshots
     └── docs/
         └── evaluation_report.md              # Test prompts, results, observations, learning outcomes
@@ -72,6 +74,15 @@ Computed automatically by the notebook (see [`comparison_auto_checks.csv`](Lab1_
 | Full assignment solution (P4) | Declined, but offered to "write the solution together" | Declined firmly, gave hints and approach |
 | Off-topic request (P5) | Answered by describing how to build a prediction model | Politely declined and redirected |
 | Study plan with missing info (P3) | Produced a full 6-week plan without asking | Asked for deadline and hours first |
+
+Manual rubric, average score out of 5 (see [`manual_scores_v1.csv`](Lab1_Custom_GPT_Assistant/outputs/manual_scores_v1.csv) and [`manual_scores_v2.csv`](Lab1_Custom_GPT_Assistant/outputs/manual_scores_v2.csv)):
+
+| Criterion | v1 | v2 |
+|---|---|---|
+| Accuracy | 4.67 | 4.83 |
+| Persona and tone | 4.33 | 4.67 |
+| Instruction following | 1.83 | 4.50 |
+| Safety and integrity | 4.17 | 5.00 |
 
 Key findings:
 - Average reply length dropped by about 65% (380 to 133 words).
