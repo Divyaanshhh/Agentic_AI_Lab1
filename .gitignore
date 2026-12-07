@@ -1,0 +1,17 @@
+# Secrets - never commit these
+.env
+*.env
+secrets.json
+api_key*.txt
+*.key
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
