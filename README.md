@@ -1,7 +1,5 @@
 # Introduction to AI Agents and Large Language Models: Lab Experiments
 
-**Programme:** B.Sc. Data Science
-**Student:** Divyansh | **Roll No.:** 24215229
 
 This repository contains my independent laboratory work for the course *Introduction to AI Agents and Large Language Models*.
 
